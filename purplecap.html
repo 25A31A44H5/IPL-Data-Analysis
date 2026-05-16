@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Purple Cap | Most Wickets Each Season</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-gradient"></div>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="logo">
+                    <span class="cricket-icon">🏏</span>
+                    <h1>IPL <span>Purple Cap</span></h1>
+                </div>
+                <p class="subtitle">Most Wickets Each Season (2008 - 2025)</p>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">📊 Dashboard</a>
+                <a href="winners.html" class="nav-link">🏆 Winners</a>
+                <a href="orangecap.html" class="nav-link">🧡 Orange Cap</a>
+                <a href="purplecap.html" class="nav-link active">💜 Purple Cap</a>
+            </nav>
+        </header>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+            <input type="text" id="seasonSearch" placeholder="🔍 Search by season or player name..." class="search-input">
+        </div>
+
+        <!-- Purple Cap Table -->
+        <div class="page-content">
+            <h2>💜 Purple Cap Winners (Most Wickets Per Season)</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr><th>Season</th><th>Player</th><th>🎯 Wickets</th><th>Team</th></tr>
+                    </thead>
+                    <tbody id="purpleTableBody"></tbody>
+                </table>
+            </div>
+            <div class="stats-summary" id="purpleSummary">
+                <!-- JS will populate summary -->
+            </div>
+            <div class="note-msg"></div>
+        </div>
+
+        <footer>
+            <p>📊 IPL Data Analysis | Purple Cap winners 2008-2025</p>
+        </footer>
+    </div>
+    <script src="data.js"></script>
+    <script src="purple-page.js"></script>
+</body>
+</html>

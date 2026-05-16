@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPL Winners | Champions & Runners-up</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-gradient"></div>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <div class="logo">
+                    <span class="cricket-icon">🏏</span>
+                    <h1>IPL <span>Winners</span></h1>
+                </div>
+                <p class="subtitle">Champions & Runners-up (2008 - 2025)</p>
+            </div>
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link">📊 Dashboard</a>
+                <a href="winners.html" class="nav-link active">🏆 Winners</a>
+                <a href="orangecap.html" class="nav-link">🧡 Orange Cap</a>
+                <a href="purplecap.html" class="nav-link">💜 Purple Cap</a>
+            </nav>
+        </header>
+
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+            <input type="text" id="seasonSearch" placeholder="🔍 Search by season (2008-2025) or team..." class="search-input">
+            <select id="teamFilter" class="team-select">
+                <option value="all">All Teams</option>
+            </select>
+        </div>
+
+        <!-- Winners Table -->
+        <div class="page-content">
+            <h2>🏆 IPL Champions & Runners-up</h2>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr><th>Season</th><th>🏆 Winner</th><th>🥈 Runner Up</th><th>Status</th></tr>
+                    </thead>
+                    <tbody id="winnersTableBody"></tbody>
+                </table>
+            </div>
+            <div class="stats-summary" id="titleSummary">
+                <!-- JS will populate title counts -->
+            </div>
+            <div class="note-msg"></div>
+        </div>
+
+        <footer>
+            <p>📊 IPL Data Analysis | Complete winners list 2008-2025</p>
+        </footer>
+    </div>
+    <script src="data.js"></script>
+    <script src="winners-page.js"></script>
+</body>
+</html>

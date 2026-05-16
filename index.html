@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPL Dashboard | Home</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="bg-gradient"></div>
+    <div class="container">
+        <!-- Header with Navigation -->
+        <header>
+            <div class="header-content">
+                <div class="logo">
+                    <span class="cricket-icon">🏏</span>
+                    <h1>IPL <span>Data Analysis</span></h1>
+                </div>
+                <p class="subtitle">Indian Premier League | 2008 - 2025 | Official Statistical Dashboard</p>
+            </div>
+            <!-- Navigation Menu -->
+            <nav class="nav-menu">
+                <a href="index.html" class="nav-link active">📊 Dashboard</a>
+                <a href="winners.html" class="nav-link">🏆 Winners</a>
+                <a href="orangecap.html" class="nav-link">🧡 Orange Cap</a>
+                <a href="purplecap.html" class="nav-link">💜 Purple Cap</a>
+            </nav>
+        </header>
+
+        <!-- Quick Stats Cards -->
+        <div class="stats-row" id="quickStats">
+            <div class="stat-card"><div class="stat-value" id="totalSeasons">-</div><div class="stat-label">Total Seasons</div></div>
+            <div class="stat-card"><div class="stat-value" id="mostWinsTeam">-</div><div class="stat-label">Most Titles</div></div>
+            <div class="stat-card"><div class="stat-value" id="highestIndividualScore">-</div><div class="stat-label">Highest Runs (Season)</div></div>
+            <div class="stat-card"><div class="stat-value" id="mostWicketsSeason">-</div><div class="stat-label">Most Wickets (Season)</div></div>
+        </div>
+
+        <!-- All-Time Records Bar -->
+        <div class="records-bar">
+            <span>🏆 Most Titles: MI & CSK (5 each)</span>
+            <span>🔥 Highest Score: 175* (Chris Gayle)</span>
+            <span>⚡ Fastest Century: 30 balls (Gayle)</span>
+            <span>📈 Most Runs: Virat Kohli</span>
+            <span>🎯 Most Wickets: Yuzvendra Chahal</span>
+        </div>
+
+        <!-- Charts Section -->
+        <div class="dashboard-grid">
+            <div class="chart-card">
+                <h3>🏆 Title Distribution by Franchise (2008-2025)</h3>
+                <canvas id="titleChart" width="400" height="300"></canvas>
+            </div>
+            <div class="chart-card">
+                <h3>🧡 Top 10 Orange Cap Scorers (All Time)</h3>
+                <canvas id="orangeBarChart" width="400" height="300"></canvas>
+            </div>
+            <div class="chart-card">
+                <h3>💜 Top 10 Purple Cap Winners (All Time)</h3>
+                <canvas id="purpleBarChart" width="400" height="300"></canvas>
+            </div>
+        </div>
+
+        <!-- Insights Box -->
+        <div class="insight-box">
+            <h4>📌 Key Insights</h4>
+            <ul id="insightsList">
+                <li>Loading insights...</li>
+            </ul>
+        </div>
+
+        <!-- Recent Winners Preview -->
+        <div class="recent-winners">
+            <h3>🏆 Recent IPL Champions</h3>
+            <div class="recent-grid" id="recentWinners">
+                <!-- JS will populate -->
+            </div>
+        </div>
+
+        <footer>
+            <p>📊 IPL Data Analysis | Official Data 2008-2025 | 2026 season in progress</p>
+        </footer>
+    </div>
+    <script src="data.js"></script>
+    <script src="dashboard.js"></script>
+</body>
+</html>
